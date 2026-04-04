@@ -17,7 +17,7 @@ I'm a Machine Learning Engineer with expertise in developing, training, and depl
 
 **Programming Languages**
 - Python (Primary)
-- SQL, Scala, R
+- SQL
 
 **Machine Learning & Deep Learning**
 - TensorFlow, PyTorch, Scikit-learn
@@ -46,7 +46,7 @@ I'm a Machine Learning Engineer with expertise in developing, training, and depl
 **Visualization & Analysis**
 - Matplotlib, Seaborn, Plotly
 - Jupyter Notebooks
-- Tableau, Power BI
+- Power BI
 
 
 ⭐ Feel free to explore my repositories! If you find any projects useful or interesting, a star would be greatly appreciated! 
