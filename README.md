@@ -16,7 +16,9 @@ I'm a Machine Learning Engineer with expertise in developing, training, and depl
 ## 💻 Technical Stack
 
 **Programming Languages**
-- Python (Primary)
+- Python (advanced)
+- c(primary) ,java
+- html ,css 
 - SQL
 
 **Machine Learning & Deep Learning**
@@ -35,7 +37,7 @@ I'm a Machine Learning Engineer with expertise in developing, training, and depl
 - Pandas, NumPy, SciPy
 - Apache Spark
 - PostgreSQL, MongoDB
-- AWS SageMaker, Google Cloud AI Platform
+- AWS SageMaker
 
 **ML Operations & Deployment**
 - MLflow, Weights & Biases
@@ -52,5 +54,4 @@ I'm a Machine Learning Engineer with expertise in developing, training, and depl
 ⭐ Feel free to explore my repositories! If you find any projects useful or interesting, a star would be greatly appreciated! 
 
 ---
-
 *Last updated: 2026*
